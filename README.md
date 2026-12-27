@@ -34,7 +34,7 @@ python game.py
 | Espaço | Disparar |
 | Fechar a janela | Encerrar |
 
-A sintaxe do código foi conferida. A execução gráfica e sonora precisa ser testada no dispositivo de destino. O projeto mantém artefatos antigos de compilação; recomenda-se executar o código-fonte em vez do executável histórico. Os recursos de terceiros devem ter suas licenças verificadas antes de redistribuição.
+A sintaxe do código foi conferida. A execução gráfica e sonora precisa ser testada no dispositivo de destino. Os artefatos antigos de compilação foram removidos da versão pública. Execute o código-fonte e gere uma nova compilação local se necessário. Os recursos de terceiros devem ter suas licenças verificadas antes de redistribuição.
 
 **Competências demonstradas:** Python, orientação a objetos, gerenciamento de eventos, sprites, colisões e estados.
 

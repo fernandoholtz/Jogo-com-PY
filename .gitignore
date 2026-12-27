@@ -1,0 +1,14 @@
+# Local secrets and developer-generated files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.vs/
+__pycache__/
+*.py[cod]
+build/
+dist/
+dist.zip
+*.exe
